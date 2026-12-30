@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<!-- Цей файл створює build.js. Змінюйте ../index.html -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Vladyslav Hrysyk: AI agents and n8n automation</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="AI agents, chatbots and n8n automation for business. Case studies with numbers, workflow diagrams and videos.">
+<link rel="canonical" href="https://hrysykvlad.github.io/en/">
+<link rel="alternate" hreflang="uk" href="https://hrysykvlad.github.io/">
+<link rel="alternate" hreflang="en" href="https://hrysykvlad.github.io/en/">
+<link rel="alternate" hreflang="x-default" href="https://hrysykvlad.github.io/en/">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://hrysykvlad.github.io/en/">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Vladyslav Hrysyk: AI agents and n8n automation">
+<meta property="og:description" content="AI agents, chatbots and n8n automation for business. Case studies with numbers, workflow diagrams and videos.">
+<meta property="og:image" content="https://hrysykvlad.github.io/img/share-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0e17">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Infant:ital,wght@1,500;1,600&family=Manrope:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="#home">Vladyslav Hrysyk</a>
+  <nav aria-label="Site sections">
+    <a href="#cases">Case studies</a><a href="#services">Services</a><a href="#process">How I work</a><a href="#about">About</a>
+  </nav>
+  <a id="lang" href="../" lang="uk" aria-label="Українська версія">UA</a>
+  <a class="btn" href="#contact">Contact</a>
+</div></header>
+
+<main id="home">
+  <section class="hero"><div class="wrap">
+    <div>
+      <p class="who"><b>Vladyslav Hrysyk</b>, AI Automator</p>
+      <h1>AI agents and automation <em>for your business</em></h1>
+      <p class="lead">Calls, leads, orders, notifications: I turn daily routine into reliable n8n workflows that run without manual work.</p>
+      <div class="row">
+        <a class="btn main" href="https://t.me/HrysykVlad"><span>Message me on Telegram</span>
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9h13M10 4l5 5-5 5"/></svg></a>
+        <a class="btn" href="#cases">See case studies</a>
+      </div>
+    </div>
+    <div class="stage">
+      <svg viewBox="0 0 600 612" aria-hidden="true">
+        <path id="w1" class="wire" d="M70 128C170 128 60 300 300 300S420 110 540 110"/>
+        <path class="wire" d="M300 300C420 300 430 262 540 262"/>
+        <path class="wire" d="M300 300C160 300 200 440 90 440"/>
+        <path class="pulse" d="M70 128C170 128 60 300 300 300S420 110 540 110"/>
+        <path class="pulse b" d="M70 128C170 128 60 300 300 300C420 300 430 262 540 262"/>
+        <path class="pulse c" d="M70 128C170 128 60 300 300 300C160 300 200 440 90 440"/>
+      </svg>
+      <div class="arch"><img src="../img/photo.jpg" alt="Vladyslav Hrysyk" width="691" height="1038"></div>
+      <div class="node" style="left:0;top:17%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 8h8M8 12h8M8 16h4"/></svg><span>New lead</span></div>
+      <div class="node" style="right:0;top:14%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 20c1-4 4-6 7-6s6 2 7 6M17 5a4 4 0 0 1 0 7M19 15c2 1 3 3 3 5"/></svg>CRM</div>
+      <div class="node" style="right:0;top:39%"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 4 3 11l6 2 2 7 3-5 5 4z"/><path d="m9 13 12-9"/></svg>Telegram</div>
+      <div class="stat" style="left:0;top:65%"><b>8 sec</b>from lead<br>to CRM</div>
+      <div class="stat" style="right:0;bottom:3%"><b>$0.0017</b>per analysed<br>call</div>
+    </div>
+  </div></section>
+
+  <section class="band" id="cases"><div class="wrap">
+    <div class="head">
+      <h2>Case studies <em>with numbers</em></h2>
+      <p class="lead">Each one has a workflow diagram, screenshots and a video. The figures come from test runs, and time savings are calculated estimates.</p>
+      <div class="chips" id="chips" role="group" aria-label="Filter case studies"></div>
+    </div>
+    <div class="cases" id="list"></div>
+    <button class="btn" id="all">Show more</button>
+  </div></section>
+
+  <section class="band tone" id="services"><div class="wrap">
+    <div class="head"><h2>What I can <em>build for you</em></h2></div>
+    <ul class="serv">
+      <li><i><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="9" width="6" height="6" rx="1.5"/><rect x="16" y="3" width="6" height="6" rx="1.5"/><rect x="16" y="15" width="6" height="6" rx="1.5"/><path d="M8 12h4M16 6h-2a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg></i>
+        <div><h3>n8n automation</h3><p>I connect forms, CRMs, spreadsheets, email and messengers so data moves between them on its own.</p></div></li>
+      <li><i><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-8l-5 4v-4H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><path d="M8 10v1M12 10v1M16 10v1"/></svg></i>
+        <div><h3>Chatbots and AI agents</h3><p>Telegram bots and agents built on ChatGPT, Claude or Gemini that advise customers, collect data and find answers.</p></div></li>
+      <li><i><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="3"/><path d="m10 9 5 3-5 3z"/></svg></i>
+        <div><h3>Social media videos</h3><p>I create short videos for your pages and ads.</p></div></li>
+      <li><i><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="m4 18 5-4 3 2 4-4 5 4"/></svg></i>
+        <div><h3>Advertising photos</h3><p>I prepare images of products and services for posts and ads.</p></div></li>
+    </ul>
+  </div></section>
+
+  <section class="band" id="creative" hidden><div class="wrap">
+    <div class="head"><h2>Videos and <em>advertising photos</em></h2></div>
+    <div class="gal" id="gal"></div>
+  </div></section>
+
+  <section class="band" id="process"><div class="wrap">
+    <div class="head"><h2>How we will <em>work together</em></h2></div>
+    <ol class="steps">
+      <li><h3>I study your process</h3><p>First I find out how things work now and where time is lost. Only then do I automate.</p></li>
+      <li><h3>I build a reliable system</h3><p>Error handling and AI cost tracking are built in from day one.</p></li>
+      <li><h3>I hand it over with documentation</h3><p>You get a clear description of the system and a result you can measure.</p></li>
+    </ol>
+  </div></section>
+
+  <section class="band tone" id="about"><div class="wrap about">
+    <div>
+      <h2>About <em>me</em></h2>
+      <p class="lead">I'm a software engineer with 3 years of commercial development in Unreal Engine and C++, now focused on AI automation.</p>
+      <p class="lead">My development background helps where ready-made blocks aren't enough: I write custom code, connect services through APIs and plan for what happens when a service doesn't respond.</p>
+    </div>
+    <dl class="tools">
+      <div><dt>Automation</dt><dd>n8n, webhooks, REST API</dd></div>
+      <div><dt>AI</dt><dd>OpenAI, Claude, Gemini, AssemblyAI</dd></div>
+      <div><dt>Bots</dt><dd>Telegram Bot API, agents with memory</dd></div>
+      <div><dt>Data and CRM</dt><dd>Zoho CRM, Klaviyo, Google Workspace, PostgreSQL</dd></div>
+      <div><dt>Development</dt><dd>JavaScript, C++, Git</dd></div>
+    </dl>
+  </div></section>
+</main>
+
+<main id="case" hidden></main>
+
+<section class="band contact" id="contact"><div class="wrap">
+  <div>
+    <h2>Tell me what takes up <em>your time</em></h2>
+    <p class="lead">Describe the process in a few sentences, and I'll tell you what can be automated.</p>
+    <a class="btn main" href="https://t.me/HrysykVlad">Message me on Telegram</a>
+  </div>
+  <dl class="links">
+    <div><dt>Telegram</dt><dd><a href="https://t.me/HrysykVlad">@HrysykVlad</a></dd></div>
+    <div><dt>Email</dt><dd><a href="mailto:vladgrisik@gmail.com">vladgrisik@gmail.com</a></dd></div>
+    <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/vlad-hrysyk-9a5b93243">vlad-hrysyk</a></dd></div>
+    <div><dt>Phone</dt><dd><a href="tel:+380676033965">+380 67 603 3965</a></dd></div>
+  </dl>
+</div></section>
+<footer><div class="wrap"><span>© Vladyslav Hrysyk</span><span>AI automation, chatbots, content</span></div></footer>
+
+<dialog id="box" aria-label="Enlarged image"><button id="close">Close</button><img id="full" alt=""></dialog>
+
+<script src="../projects.js"></script>
+<script src="../app.js"></script>
+</body>
+</html>
