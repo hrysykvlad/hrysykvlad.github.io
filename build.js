@@ -21,7 +21,7 @@ const swap = (text, from, to) => {
 let en = uk
   .replace(/<(\w+)([^>]*?) data-en="([^"]*)"([^>]*)>[\s\S]*?<\/\1>/g, (_, tag, a, text, b) => `<${tag}${a}${b}>${decode(text)}</${tag}>`)
   .replace(/(alt|aria-label|content)="[^"]*" data-en-label="([^"]*)"/g, '$1="$2"')
-  .replace(/(href|src)="(style\.css|favicon\.svg|projects\.js|app\.js|img\/[^"]*)"/g, '$1="../$2"');
+  .replace(/(href|src)="(style\.css|favicon\.svg|projects\.js|app\.js|certificate\.pdf|img\/[^"]*)"/g, '$1="../$2"');
 en = swap(en, '<html lang="uk">', '<html lang="en">');
 en = swap(en, `<link rel="canonical" href="${site}">`, `<link rel="canonical" href="${site}en/">`);
 en = swap(en, `<meta property="og:url" content="${site}">`, `<meta property="og:url" content="${site}en/">`);

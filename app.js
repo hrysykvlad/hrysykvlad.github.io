@@ -109,7 +109,7 @@
   addEventListener("hashchange", () => route(false));
 
   // Збільшення картинок
-  $("case").addEventListener("click", e => {
+  document.addEventListener("click", e => {
     const img = e.target.closest(".zoom")?.querySelector("img");
     if (!img) return;
     Object.assign($("full"), { src: img.src, alt: img.alt, className: img.className });
@@ -131,4 +131,12 @@
   drawList();
   drawCreative();
   route(true);
+
+  // Після завантаження шрифтів висота сторінки змінюється, тож уточнюємо позицію розділу
+  let moved = false;
+  for (const x of ["wheel", "touchstart", "keydown", "pointerdown"]) addEventListener(x, () => moved = true, { once: true, passive: true });
+  addEventListener("load", () => document.fonts.ready.then(() => {
+    const key = location.hash.slice(1);
+    if (key && !moved && !shown) $(key)?.scrollIntoView({ behavior: "instant" });
+  }));
 }

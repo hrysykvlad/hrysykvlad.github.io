@@ -114,6 +114,13 @@ h1 em{display:block;margin:.08em 0 0}
 .tools div:last-child{border-bottom:1px solid var(--line)}
 .tools dt{color:var(--blue)}
 
+/* Сертифікат */
+.cert{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:center}
+.cert .zoom{border-radius:24px;overflow:hidden;border:1px solid var(--line)}
+.cert .zoom img{height:auto}
+.cert .lead{margin:22px 0 28px}
+.cert .nums{margin-bottom:32px}
+
 /* Контакти */
 .contact{background:var(--peach);color:#1b1210}
 .contact .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:center}
@@ -167,7 +174,7 @@ dialog button{display:block;margin:0 auto 12px;min-height:44px;padding:8px 24px;
 
 @media(max-width:900px){
   nav{display:none}
-  .hero .wrap,.case,.about,.contact .wrap,.two{grid-template-columns:minmax(0,1fr)}
+  .hero .wrap,.case,.about,.cert,.contact .wrap,.two{grid-template-columns:minmax(0,1fr)}
   .case:nth-child(even) .shot{order:0}
   .shot{min-height:0;aspect-ratio:16/8}
   .stage{max-width:520px}
