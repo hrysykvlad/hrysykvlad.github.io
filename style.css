@@ -196,5 +196,7 @@ dialog button{display:block;margin:0 auto 12px;min-height:44px;padding:8px 24px;
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
 @media(prefers-reduced-motion:no-preference){
   @supports(animation-timeline:view()){.case,.serv li,.steps li,.shots figure{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 70%}}
-  @keyframes rise{from{transform:translateY(48px)}}
+  /* Картки зсуваються менше, ніж відступ до кнопки «Дивитися більше», щоб не налізати на неї */
+  .case{--rise:16px}
+  @keyframes rise{from{transform:translateY(var(--rise,48px))}}
 }

@@ -23,7 +23,7 @@ const PROJECTS = [
     id: "leads",
     type: "Обробка заявок",
     title: "Заявки з лендінгу самі потрапляють у CRM, Telegram і розсилку",
-    note: "",
+    note: "Навчальний кейс",
     client: "Фітнес-студія",
     stack: ["n8n", "Claude API", "Wix", "Zoho CRM", "Klaviyo", "Google Sheets", "Telegram Bot API"],
     summary: "Лендінг і воркфлоу, який записує кожну заявку, визначає, наскільки клієнт готовий купити, і одразу сповіщає власника.",
@@ -62,7 +62,7 @@ const PROJECTS = [
     en: {
       type: "Lead processing",
       title: "Landing page leads reach the CRM, Telegram and email lists on their own",
-      note: "",
+      note: "Training project",
       client: "Fitness studio",
       summary: "A landing page and a workflow that records every lead, works out how ready the person is to buy and notifies the owner right away.",
       cover: "n8n workflow: webhook, spreadsheet, Telegram, CRM and an AI model",
